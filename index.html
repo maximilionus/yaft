@@ -24,63 +24,63 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
         <link rel="stylesheet" href="styles/style.css">
     </head>
     <body>
-        <div class="container-info">
-            <div class="content-base content-info">
-                Page designed for basic font rendering tests, including
-                <b>Latin</b>, <b>Cyrillic</b>, and <b>CJK</b> characters with
-                default <i>sans-serif</i>, <i>serif</i>, and <i>monospace</i>
-                typefaces.
-            </div>
+        <header class="island">
+            <h1 class="island-title">Font Test</h1>
+
+            <span class="island-separator" aria-hidden="true"></span>
+
+            <a class="island-link" href="https://github.com/maximilionus">@maximilionus</a>
+            <a class="island-link" href="https://github.com/maximilionus/font-test/raw/refs/heads/master/LICENSE">GPLv3</a>
+            <a class="island-link island-icon-link" href="https://github.com/maximilionus/font-test-web" title="Source code" aria-label="Source code">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                </svg>
+            </a>
+        </header>
+
+        <div class="font-island">
+            <span class="island-font" data-font-family="sans-serif">
+                <span class="island-font-name">sans-serif</span>
+                <span class="island-font-resolved">…</span>
+            </span>
+            <span class="island-font" data-font-family="serif">
+                <span class="island-font-name">serif</span>
+                <span class="island-font-resolved">…</span>
+            </span>
+            <span class="island-font" data-font-family="monospace">
+                <span class="island-font-name">monospace</span>
+                <span class="island-font-resolved">…</span>
+            </span>
         </div>
-        <div class="container-info">
-            <a href="https://github.com/maximilionus">
-                <div class="content-base content-info">@maximilionus</div>
-            </a>
-            <a href="https://github.com/maximilionus/font-test/raw/refs/heads/master/LICENSE">
-                <div class="content-base content-info">GPLv3</div>
-            </a>
-            <a href="https://github.com/maximilionus/font-test-web">
-                <div class="content-base content-info">Source code</div>
-            </a>
-        </div>
+
+        <p class="page-note">
+            Page designed for basic font rendering tests, including
+            <b>Latin</b>, <b>Cyrillic</b>, and <b>CJK</b> characters with
+            default <i>sans-serif</i>, <i>serif</i>, and <i>monospace</i>
+            typefaces. Samples are grouped by pixel size and language.
+        </p>
 
         <div class="container-samples">
-            <div class="content-base content-light" id="content-source">
-                <div class="content-base content-info">
-                    sans-serif
-                </div>
+            <section class="content-base content-light">
+                <h2 class="theme-label">Light</h2>
+            </section>
+            <section class="content-base content-dark">
+                <h2 class="theme-label">Dark</h2>
+            </section>
+            <section class="content-base content-low-contrast">
+                <h2 class="theme-label">Low contrast</h2>
+            </section>
+        </div>
 
-                <div class="font-sans-serif" id="text-source">
-                    The <b>quick brown fox</b> jumps over the <i>lazy dog</i>.
-
-                    <b>Flygande bäckasiner</b> söka hwila <i>på mjuka tuvor</i>.
-
-                    <b>Съешь ещё этих мягких</b> французских булок, да <i>выпей же чаю</i>.
-
-                    <b>いろはにほへと</b> ちりぬるを, わがよたれそ <i>つねならむ</i>.
-
-                    <b>假如生活欺骗了你</b>, 不要悲伤, 不要心急, <i>忧郁的日子里需要镇静</i>.
-
-                    <b>דג סקרן שט לו</b> בים זך, <i>אך מצא חוף</i>.
-
-                    <b>صِفْ خَلْقَ يَكَ بِالْحُسْنِ</b>, تجِدْهُ <i>يفُوقُ الوَصْفَ</i>.
-
-                    <b>प्यारे लाल</b> कुत्ते, तुम <i>धीरे से कूदो</i>.
-                </div>
-
-                <div class="content-base content-info">
-                    serif
-                </div>
-                <div class="font-serif"></div>
-
-                <div class="content-base content-info">
-                    monospace
-                </div>
-                <div class="font-monospace"></div>
-            </div>
-
-            <div class="content-base content-dark"></div>
-            <div class="content-base content-low-contrast"></div>
+        <div id="text-source" hidden>
+            <div class="sample" data-lang="en" data-label="English">The <b>quick brown fox</b> jumps over the <i>lazy dog</i>.</div>
+            <div class="sample" data-lang="sv" data-label="Swedish"><b>Flygande bäckasiner</b> söka hwila <i>på mjuka tuvor</i>.</div>
+            <div class="sample" data-lang="ru" data-label="Russian"><b>Съешь ещё этих мягких</b> французских булок, да <i>выпей же чаю</i>.</div>
+            <div class="sample" data-lang="ja" data-label="Japanese"><b>いろはにほへと</b> ちりぬるを, わがよたれそ <i>つねならむ</i>.</div>
+            <div class="sample" data-lang="zh" data-label="Chinese"><b>假如生活欺骗了你</b>, 不要悲伤, 不要心急, <i>忧郁的日子里需要镇静</i>.</div>
+            <div class="sample" data-lang="he" data-label="Hebrew"><b>דג סקרן שט לו</b> בים זך, <i>אך מצא חוף</i>.</div>
+            <div class="sample" data-lang="ar" data-label="Arabic"><b>صِفْ خَلْقَ يَكَ بِالْحُسْنِ</b>, تجِدْهُ <i>يفُوقُ الوَصْفَ</i>.</div>
+            <div class="sample" data-lang="hi" data-label="Hindi"><b>प्यारे लाल</b> कुत्ते, तुम <i>धीरे से कूदो</i>.</div>
         </div>
 
         <script src="scripts/generate_content.js"></script>
