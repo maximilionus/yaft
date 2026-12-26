@@ -1,6 +1,6 @@
 /*********************************************************************
 Script for filling the index page with content from sample.
-Copyright (C) 2024-2025  Max Gashutin <maximilionuss@gmail.com>
+Copyright (C) 2024-2026  maximilionus <maximilionuss@gmail.com>
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
