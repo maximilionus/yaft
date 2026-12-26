@@ -110,33 +110,6 @@ a:focus-visible {
     background: rgb(255 255 255 / 0.18);
 }
 
-.island-font {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.5em;
-    padding: var(--space-1) var(--space-3);
-    border-radius: var(--radius-pill);
-    background: rgb(255 255 255 / 0.08);
-    transition: background 0.2s ease;
-}
-
-.island-font:hover {
-    background: rgb(255 255 255 / 0.16);
-}
-
-.island-font-name {
-    font-weight: 600;
-}
-
-.island-font-resolved {
-    max-width: 18ch;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    font-size: 0.8em;
-    opacity: 0.65;
-}
-
 .island-link {
     padding: var(--space-1) var(--space-3);
     border-radius: var(--radius-pill);
@@ -154,28 +127,6 @@ a:focus-visible {
 
 .island-icon-link svg {
     display: block;
-}
-
-/* ------------------------------------------------------------------ */
-/* Detected font families (separate object under the header)              */
-/* ------------------------------------------------------------------ */
-
-.font-island {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-1) var(--space-2);
-
-    width: fit-content;
-    max-width: calc(100% - 2 * var(--space-3));
-    margin: var(--space-3) auto 0;
-    padding: var(--space-1);
-
-    color: var(--color);
-    background: var(--color-bg-dark);
-    border-radius: var(--radius-pill);
-    box-shadow: 0 8px 24px rgb(0 0 0 / 0.25);
 }
 
 /* ------------------------------------------------------------------ */
