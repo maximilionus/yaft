@@ -80,7 +80,7 @@ button:focus-visible {
 .island {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: stretch;
     justify-content: center;
     gap: var(--space-1) var(--space-2);
 
@@ -111,7 +111,11 @@ button:focus-visible {
     background: rgb(255 255 255 / 0.18);
 }
 
+/* Every island item stretches to the island's full content height, so
+   the icon buttons and the text buttons share the same height. */
 .island-link {
+    display: inline-flex;
+    align-items: center;
     padding: var(--space-1) var(--space-3);
     border-radius: var(--radius-pill);
     transition: background 0.2s ease;
