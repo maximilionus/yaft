@@ -62,7 +62,8 @@ a {
     text-decoration: none;
 }
 
-a:focus-visible {
+a:focus-visible,
+button:focus-visible {
     outline: 2px solid var(--color-accent);
     outline-offset: 2px;
 }
@@ -126,6 +127,20 @@ a:focus-visible {
 }
 
 .island-icon-link svg {
+    display: block;
+}
+
+.island-shot {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.island-shot svg {
     display: block;
 }
 
