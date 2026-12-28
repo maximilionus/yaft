@@ -238,6 +238,34 @@ function measureMaxTextWidth() {
     return Math.ceil(max) + 8;
 }
 
+/* Name of the saved capture: "yaft-capture-yyyy_mm_dd-hh_mm_ss-N...",
+   where the additional blocks N... come from the user agent string. */
+function captureFileName() {
+    const now = new Date();
+    const pad = (value) => String(value).padStart(2, '0');
+
+    const stamp = [
+        now.getFullYear(),
+        pad(now.getMonth() + 1),
+        pad(now.getDate()),
+    ].join('_')
+        + '-'
+        + [
+            pad(now.getHours()),
+            pad(now.getMinutes()),
+            pad(now.getSeconds()),
+        ].join('_');
+
+    /* The user agent is split into filename-safe blocks, so that no
+       character needing escaping ever reaches the file system. */
+    const blocks = navigator.userAgent
+        .split(/[^A-Za-z0-9]+/)
+        .filter((block) => block.length > 0)
+        .join('-');
+
+    return `yaft-capture-${stamp}-${blocks}.png`;
+}
+
 /* Draws all theme panes side by side and saves them as a PNG. */
 function drawShot() {
     const layout = shotLayout;
@@ -281,7 +309,7 @@ function drawShot() {
     canvas.toBlob((blob) => {
         const link = document.createElement('a');
         link.href = URL.createObjectURL(blob);
-        link.download = 'font-test-samples.png';
+        link.download = captureFileName();
         link.click();
         setTimeout(() => URL.revokeObjectURL(link.href), 1000);
     });
